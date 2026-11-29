@@ -5,7 +5,16 @@ tags: [Soup, Dad]
 description: PLACEHOLDER
 ---
 This was one of my Dad's favorite soups.  It's still one of mine.  I find myself digging up the recipe every couple months, regardless of season or weather.  So, here it is.  
-**Soup**10 cups waterEnough beef bouillon for water2 teaspoons oregano4 teaspoons ground cumin1/2 bunch fine chopped cilantro2 28 oz cans of chopped tomatoesChopped veggies, 2 cups each:* Carrots
+
+**Soup**
+* 10 cups water
+* Enough beef bouillon for water
+* 2 teaspoons oregano
+* 4 teaspoons ground cumin
+* 1/2 bunch fine chopped cilantro
+* 2 28 oz cans of chopped tomatoes
+Chopped veggies, 2 cups each:
+* Carrots
 * Bell Pepper
 * Onion
 * Zucchini
