@@ -5,7 +5,7 @@ tags: [Soup, Seafood, Chowder]
 description: My recreation of an "award winning" chowder from a post.
 ---
 
-This is my interpretation of a Facebook (I think) post of a recipe for "Michael's Clam Chowder".  Apparently it once won the Hampton Beach chowder festival.  So far I've made it at once.  If we like it, I'll probably tweak it as I see fit.
+This is my interpretation of a Facebook (I think) post of a recipe for "Michael's Clam Chowder".  Apparently it once won the Hampton Beach chowder festival.  So far I've made it at once.  We all liked it a lot.  The clams came out a little chewy, but I had a hard time getting the temperature right.  It was either too hot or too cold, so the 1 hour cook probably could have used more time.  I always add pepper and oyster crackers to my chowder, but realized when I was almost done, I didn't add anything and I didn't even notice.
 
 <!-- Posted as "Michael's clam chowder".  Apparently it once won the Hampton Beach chowder festival
 
@@ -45,7 +45,7 @@ Then you add a whole stick of butter to the bacon fat then add the onion, celery
 - 3 - 4 stalks of celery, chopped (Used 4)
 - 3 - 5 cloves of garlic, minced (Used 4)
 - 1 lb baby white potatoes, quartered
-- 1 - 1 1/2 cups of flour, depending how thick you like it.
+- 1 cup of flour
 - 3 cans of chopped clams (Snow's chopped clams, 6.5 oz)
 - 1 container of chopped clams from the seafood counter (12 ounces)
 - 2 jars of clam juice (Snow's clam juice, 8 oz)
