@@ -25,7 +25,8 @@ Makes a 9"x13" pan full
 - 1/2 tsp salt
 - 1/4 tsp fresh ground black peppercorns (or mixed, for color)
 - 1/4 tsp chili powder
-- olive oil for brushing.  
+- olive oil for brushing
+{: .ingredients}
 
 ### Instructions
 1. Remove husk and brush corn with the olive oil.

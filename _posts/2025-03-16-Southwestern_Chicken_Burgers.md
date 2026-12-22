@@ -11,19 +11,19 @@ I've been trying to eat healthier.  These chicken burgers are super tasty and l
 
 
 ### Ingredients
-
-* 2 pounds ground chicken
-* 1 red pepper, one onion, processed in food processor, strained to remove excess liquid
-* ~1/2 bunch of cilantro and 2 cloves of garlic, food processed
-* 1/2 cup panko
-* 1 tsp cumin
-* 1 tsp smoked paprika
-* 1/2 tsp garlic powder
-* 1/2 tsp onion powder
-* 1/2 tsp coriander
-* 1 tsp salt
-* 1 tsp pepper
-* 1/4 tsp cayenne
+- 2 pounds ground chicken
+- 1 red pepper, one onion, processed in food processor, strained to remove excess liquid
+- ~1/2 bunch of cilantro and 2 cloves of garlic, food processed
+- 1/2 cup panko
+- 1 tsp cumin
+- 1 tsp smoked paprika
+- 1/2 tsp garlic powder
+- 1/2 tsp onion powder
+- 1/2 tsp coriander
+- 1 tsp salt
+- 1 tsp pepper
+- 1/4 tsp cayenne
+{: .ingredients}
 
 ### Instructions
 

@@ -16,6 +16,7 @@ Every Thanksgiving, Crystal's dad, John, AKA Popcorn, Daddy John, brought the co
 - hot sauce
 - Generous handful of pulled pork, rough chopped
 - 2 cups chicken broth (water and bouillon)
+{: .ingredients}
 
 ### Instructions
 1. Cut up bacon and render in the pot. When crispy, remove bacon (for now)

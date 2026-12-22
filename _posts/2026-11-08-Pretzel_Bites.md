@@ -21,6 +21,7 @@ Link to the original recipe: https://altonbrown.com/recipes/homemade-soft-pretz
 - Vegetable oil, for the bowl and pan
 - Additional melted unsalted butter for brushing on cooked pretzels
 - Pretzel salt
+{: .ingredients}
 
 ## Instructions
 1. Combine the 1 1/2 cups warm water, the sugar, and kosher salt in the bowl of a stand mixer and sprinkle the yeast on top. Set aside until the mixture foams, about 5 minutes.

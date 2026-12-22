@@ -18,6 +18,7 @@ This recipe is a double of the original because I include the spine too.
 - 2 carrots, sliced
 - 2 teaspoons of whole black peppercorns
 - 2 bay leaves
+{: .ingredients}
 
 #### Gravy
 - 1 stick of butter

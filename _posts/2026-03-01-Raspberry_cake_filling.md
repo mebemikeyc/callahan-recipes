@@ -15,6 +15,7 @@ I sort of followed step 1.  Ran the raspberries through a strainer and added to
 - 1 cup heavy whipping cream
 - 1 lb frozen raspberries -- what remains from the steps above
 - 1/4 cup sugar
+{: .ingredients}
   
 ## Instructions
 1. In a bowl, melt the white chocolate and raspberry juice, over a double boiler or in the microwave. Stir until smooth. Whip the heavy cream until just soft peaks, it should be thick, but still VERY soft. Fold that into the white chocolate mixture. Fold in the fruit.

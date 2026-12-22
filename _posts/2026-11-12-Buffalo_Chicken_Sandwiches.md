@@ -19,6 +19,7 @@ Who doesn't love a nice, somewhat spicy, Buffalo chicken sandwich?!  Though I've
 - 1 cup Frank's red hot sauce
 - 1 stick of cold butter
 - A tablespoon or two of Dijon mustard
+{: .ingredients}
 
 ## Instructions: 
 

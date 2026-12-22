@@ -12,6 +12,7 @@ description: My favorite apple crisp recipe
 - 2 tablespoons white sugar
 - 3/4 teaspoon ground cinnamon
 - 1 or 2 tablespoons lemon juice
+{: .ingredients}
 
 #### Topping
 - 1 cup light brown sugar
@@ -20,6 +21,7 @@ description: My favorite apple crisp recipe
 - 1 stick cold unsalted butter, diced into cubes
 - 1 teaspoon ground cinnamon
 - pinch of kosher salt
+{: .ingredients}
 
 
 ### Instructions

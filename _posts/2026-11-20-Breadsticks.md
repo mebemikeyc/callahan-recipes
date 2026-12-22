@@ -15,11 +15,13 @@ I first made these to go with a copycat of Olive Garden's Zuppa Toscana.  Breads
 - 1 1/2 tsp salt
 - 3 1/3 cups (433 grams) bread flour
 - 1/2 tsp garlic powder (optional)
+{: .ingredients}
 
 ### Topping
 - 2 tbsp unsalted butter, nelted
 - 1/4 tsp salt
 - 1/4 tsp garlic powder
+{: .ingredients}
 
 ### Instructions
 1. Whisk the warm water, yeast, and sugar together in the bowl of your stand mixer. Let it sit for 5–10 minutes until foamy and frothy on top.

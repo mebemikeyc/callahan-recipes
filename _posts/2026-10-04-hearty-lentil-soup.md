@@ -26,6 +26,7 @@ A simple, filling soup that tastes even better the next day. It uses pantry stap
 - Juice of ½ lemon
 - Salt and black pepper, to taste
 - Fresh parsley, chopped, for serving
+{: .ingredients}
 
 ## Instructions
 

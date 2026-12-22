@@ -15,6 +15,7 @@ I first made this while Crystal was on vacation.  I probably made it more work t
 - Mixture of masa harina and all purpose flour for coating.  Roughly 70/30 ratio of AP flour to corn.
 - Oil for frying. Corn, vegetable, canola, something like that.
 - 1 cup shredded mozzarella cheese (optional)
+{: .ingredients}
 
 ### Alfredo Ingredients
 - 1 stick of unsalted butter
@@ -24,6 +25,7 @@ I first made this while Crystal was on vacation.  I probably made it more work t
 - 1/2 teaspoon salt
 - 1/2 teaspoon ground black pepper
 - 2 cups (200 grams) freshly grated parmesan cheese
+{: .ingredients}
 
 ## Instructions
 

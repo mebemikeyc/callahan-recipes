@@ -18,6 +18,7 @@ The wife loves the Taco Bell chicken quesadillas.  The sauce makes them what th
 - 2 teaspoons paprika
 - 1/2 teaspoon cayenne
 - 1/2 teaspoon garlic powder
+{: .ingredients}
 
 Mix all ingredients together and put in a squeeze bottle for easy distribution.  
 

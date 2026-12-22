@@ -8,19 +8,19 @@ description: Delicious marinade for tacos, similar to al pastor.
 I've always loved tacos al pastor.  I used to think that using the trompo / top thing was the key, but using this marinade, grilling then simmering to make tender makes for perfect tacos.  I use this recipe as a kinda loose guideline and almost always double it.
 
 ### Ingredients
-
-* 2 Tablespoons butter
-* 1/4 cup white onion (diced)
-* 4 cloves garlic
-* 1/2 cup chicken stock (or bouillon and water)
-* 2 dried ancho chili peppers
-* 2 chipotle chili peppers in adobo sauce
-* 1 1/2 Tablespoons achiote paste (or powder)
-* 2 teaspoons cumin
-* 2 teaspoons Mexican oregano
-* 1 1/2 Tablespoons kosher salt
-* 1 Tablespoon sugar
-* 1/3 cup white vinegar
+- 2 Tablespoons butter
+- 1/4 cup white onion (diced)
+- 4 cloves garlic
+- 1/2 cup chicken stock (or bouillon and water)
+- 2 dried ancho chili peppers
+- 2 chipotle chili peppers in adobo sauce
+- 1 1/2 Tablespoons achiote paste (or powder)
+- 2 teaspoons cumin
+- 2 teaspoons Mexican oregano
+- 1 1/2 Tablespoons kosher salt
+- 1 Tablespoon sugar
+- 1/3 cup white vinegar
+{: .ingredients}
 
 ### Preparation
 

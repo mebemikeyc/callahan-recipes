@@ -11,6 +11,7 @@ description: My favorite cranberry sauce recipe
 - enough water to make 1 cup liquid after orange juice (I needed ~1/2 cup)
 - 3/4 cup light brown sugar
 - 1/2 teaspoon vanilla extract
+{: .ingredients}
 
 ### Instructions
 1. Zest then juice the orange.  It's easier to zest a whole orange. Set the zest aside.

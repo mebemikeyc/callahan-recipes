@@ -9,6 +9,7 @@ description: Tasty orange / cranberry side dish for Thanksgiving
 - One bag of fresh cranberries, 12 oz
 - 1 orange, cut in chunks
 - 1 cup white sugar
+{: .ingredients}
 
 ### Instructions
 1. Add all ingredients to a food processor.

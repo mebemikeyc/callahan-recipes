@@ -25,6 +25,7 @@ In early 2020, I started making a chicken curry that my sons really loved. It wa
 - 1 teaspoon coriander powder
 - 1 teaspoon kasuri methi (dried fenugreek leaves)
 - 1 tablespoon olive oil
+{: .ingredients}
 
 ### For the Sauce
 
@@ -42,6 +43,7 @@ In early 2020, I started making a chicken curry that my sons really loved. It wa
 - 1 1/2 teaspoon garam masala
 - 1 1/2 teaspoon ground coriander
 - 1/2 teaspoon ground cumin
+{: .ingredients}
 
 ### Final Assembly
 

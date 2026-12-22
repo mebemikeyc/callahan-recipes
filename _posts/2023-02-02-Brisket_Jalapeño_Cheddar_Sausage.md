@@ -24,6 +24,7 @@ I got a meat grinder / sausage stuffer for Christmas!!  These are the first sau
 - 60 ml cream
 - 30 grams jalapeños
 - 100 grams cubed sharp cheddar
+{: .ingredients}
 
 I followed the instructions in the recipe, but I think everything should have been colder.  I did a double batch, which was too big for the mixing bowl to mix the ingredients without making a big mess.  And, it really didn't mix as well as I had hoped.  Next time I will probably start mixing by hand first, then machine mixing in smaller batches.  
 Also, I don't think I soaked the casings long enough.  They tore really easy.  

@@ -17,6 +17,7 @@ description: Delicious smoked turkey for Thanksgiving
 - 3 tablespoons whole black peppercorns
 - 5 whole bay leaves
 - Peels of 3 oranges
+{: .ingredients}
 
 #### Dry Rub
 I made a double batch to make sure I had enough.
@@ -30,6 +31,7 @@ I made a double batch to make sure I had enough.
 - 1 tsp cumin
 - 1 tsp mustard
 - 1 tsp oregano
+{: .ingredients}
 
 ### Instructions
 

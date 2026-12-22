@@ -11,6 +11,7 @@ description: PLACEHOLDER
 * 1 lb. dried navy beans
 * 1 1/2 cups onion, diced
 * 1/2 lb. bacon, diced
+{: .ingredients}
 
 #### Sauce Ingredients
 
@@ -21,6 +22,7 @@ description: PLACEHOLDER
 * 3/4 cup light brown sugar
 * 3/4 cup ketchup
 * 1 1/2 cups boiling water
+{: .ingredients}
 
 ### Instructions
 
