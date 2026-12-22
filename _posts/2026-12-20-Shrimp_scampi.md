@@ -15,6 +15,7 @@ We went out for dinner as a family (to the 99), and Crystal ordered shrimp scamp
 - 1/2 cup dry white wine, such as savignon blanc
 - 1/4 tsp red pepper flakes, or to taste
 - 2 tbsp fresh squeezed lemon juice
+{: .ingredients}
 
 ## Instructions
 1. Heat olive oil and 2 tbsp butter in a large pan or skillet over medium-high heat

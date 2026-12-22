@@ -1,0 +1,84 @@
+<div class="recipe-scaler" role="group" aria-label="Scale recipe" hidden>
+  <span>Scale:</span>
+  <button type="button" data-scale="0.5" aria-pressed="false">½×</button>
+  <button type="button" data-scale="1" aria-pressed="true">1×</button>
+  <button type="button" data-scale="2" aria-pressed="false">2×</button>
+  <button type="button" data-scale="3" aria-pressed="false">3×</button>
+</div>
+
+<style>
+  .recipe-scaler { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
+  .recipe-scaler[hidden] { display: none; }
+  .recipe-scaler button { font: inherit; padding: .25rem .8rem; cursor: pointer;
+    background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 4px; }
+  .recipe-scaler button[aria-pressed="true"] { font-weight: bold; box-shadow: inset 0 0 0 2px currentColor; }
+  @media print { .recipe-scaler { display: none; } }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.querySelector('.recipe-scaler');
+  var items = document.querySelectorAll('.ingredients li');
+  if (!box || !items.length) return;
+
+  var glyphs = { '½': 1/2, '⅓': 1/3, '⅔': 2/3, '¼': 1/4, '¾': 3/4,
+                 '⅛': 1/8, '⅜': 3/8, '⅝': 5/8, '⅞': 7/8 };
+  var G = '[½⅓⅔¼¾⅛⅜⅝⅞]';
+  // "1 1/2", "3/4", "1½", "½", "2.5", "2"
+  var NUM = '(?:\\d+\\s+\\d+/\\d+|\\d+/\\d+|\\d*\\s?' + G + '|\\d+(?:\\.\\d+)?)';
+  // A quantity at the start of the line, optionally a range such as "2-3" or "2 to 3"
+  var QTY = new RegExp('^(\\s*)(' + NUM + ')(?:(\\s*(?:-|–|to)\\s*)(' + NUM + '))?');
+
+  function toNumber(s) {
+    var g = s.match(new RegExp(G));
+    if (g) return (parseFloat(s) || 0) + glyphs[g[0]];
+    return s.trim().split(/\s+/).reduce(function (sum, part) {
+      var f = part.split('/');
+      return sum + (f.length === 2 ? f[0] / f[1] : parseFloat(part));
+    }, 0);
+  }
+
+  function format(n) {
+    var whole = Math.floor(n), rest = n - whole;
+    if (rest < 0.01) return String(whole);
+    if (rest > 0.99) return String(whole + 1);
+    var names = Object.keys(glyphs);
+    for (var i = 0; i < names.length; i++) {
+      if (Math.abs(rest - glyphs[names[i]]) < 0.01) return (whole || '') + names[i];
+    }
+    return String(Math.round(n * 100) / 100);
+  }
+
+  // Remember the original text of each line, so scaling never compounds
+  var originals = [];
+  items.forEach(function (li) {
+    var walker = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue.trim()) {
+        originals.push({ node: node, text: node.nodeValue });
+        break;
+      }
+    }
+  });
+
+  box.hidden = false;
+  box.addEventListener('click', function (e) {
+    var button = e.target.closest('button');
+    if (!button) return;
+    var scale = Number(button.dataset.scale);
+
+    originals.forEach(function (o) {
+      o.node.nodeValue = scale === 1 ? o.text : o.text.replace(QTY, function (m, space, a, sep, b) {
+        var out = space + format(toNumber(a) * scale);
+        if (b) out += sep + format(toNumber(b) * scale);
+        return out;
+      });
+    });
+
+    box.querySelectorAll('button').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn === button));
+    });
+  });
+});
+</script>
