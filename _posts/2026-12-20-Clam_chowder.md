@@ -7,6 +7,8 @@ description: My recreation of an "award winning" chowder from a post.
 
 This is my interpretation of a Facebook (I think) post of a recipe for "Michael's Clam Chowder".  Apparently it once won the Hampton Beach chowder festival.  So far I've made it at once.  We all liked it a lot.  The clams came out a little chewy, but I had a hard time getting the temperature right.  It was either too hot or too cold, so the 1 hour cook probably could have used more time.  I always add pepper and oyster crackers to my chowder, but realized when I was almost done, I didn't add anything and I didn't even notice.
 
+Update: Apparently, the trick to keeping the clams tender is to not boil them.  Add the clams when you add the cream, and don't let it come to a boil again.
+
 <!-- Posted as "Michael's clam chowder".  Apparently it once won the Hampton Beach chowder festival
 
 3 cans of chopped clams in clam juice and one of those containers of clams from the seafood counter
