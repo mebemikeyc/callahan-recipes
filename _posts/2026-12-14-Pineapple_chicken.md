@@ -25,6 +25,7 @@ One day during the pandemic, I decided it was criminal that I didn't have a reci
 - 2 red peppers, cut into bite size pieces
 - 1/2 cup cashews
 - Pineapple from 1 can of pineapple chunks
+{: .ingredients}
 
 
 ## Instructions

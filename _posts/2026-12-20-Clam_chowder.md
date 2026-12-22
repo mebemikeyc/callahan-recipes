@@ -56,7 +56,7 @@ Then you add a whole stick of butter to the bacon fat then add the onion, celery
 - 1/4 tsp dried parsley
 - 1/4 tsp dried oregano
 - 1/4 tsp dried thyme
-
+{: .ingredients}
 
 ## Instructions
 1. Cut bacon to small pieces, fry and move to a plate, reserving the fat in the pan.

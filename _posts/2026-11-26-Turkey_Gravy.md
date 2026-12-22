@@ -23,7 +23,7 @@ This recipe is a double of the original because I include the spine too.
 - 1 stick of butter
 - 1/2 cup of flour
 - 1 quart of turkey stock, made above
-
+{: .ingredients}
 
 ### Instructions
 
