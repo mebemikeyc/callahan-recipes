@@ -49,22 +49,38 @@ document.addEventListener('DOMContentLoaded', function () {
     return String(Math.round(n * 100) / 100);
   }
 
+  // Weights and volumes inside parentheses, such as "(250 g)" or "(1,000 to 1,200 g)"
+  var N = '(?:\\d{1,3}(?:,\\d{3})+|' + NUM + ')';
+  var MEASURE = new RegExp('(' + N + ')(?:(\\s*(?:-|–|to)\\s*)(' + N + '))?(\\s*(?:g|grams?|kg|ml|mL|l|L|oz|ounces?|lbs?)\\b)', 'g');
+  // True when "(" comes right after the count, as in "1 (14 oz) can"
+  var COUNT_ONLY = new RegExp('^\\s*' + NUM + '\\s*$');
+
+  function scaleParens(text, scale) {
+    return text.replace(/\([^)]*\)/g, function (paren, offset) {
+      if (/\beach\b/.test(paren) || COUNT_ONLY.test(text.slice(0, offset))) return paren;
+      return paren.replace(MEASURE, function (m, a, sep, b, unit) {
+        var metric = /^\s*(g|gram|kg|ml|mL|l|L)/.test(unit);
+        function scaled(x) {
+          var n = toNumber(x.replace(/,/g, '')) * scale;
+          return metric ? String(Math.round(n * 100) / 100) : format(n);
+        }
+        return scaled(a) + (b ? sep + scaled(b) : '') + unit;
+      });
+    });
+  }
+
   // Remember the original text of each line, so scaling never compounds
   var originals = [];
   items.forEach(function (li) {
     var walker = document.createTreeWalker(li, NodeFilter.SHOW_TEXT);
-    var node;
+    var node, first = true;
     while ((node = walker.nextNode())) {
       if (node.nodeValue.trim()) {
-        originals.push({ node: node, text: node.nodeValue });
-        break;
+        originals.push({ node: node, text: node.nodeValue, first: first });
+        first = false;
       }
     }
   });
-
-  var heading = Array.from(document.querySelectorAll('h1, h2, h3, h4, h5, h6'))
-    .find(function (h) { return /^ingredients\b/i.test(h.textContent.trim()); });
-  if (heading) heading.before(box);
 
   box.hidden = false;
   box.addEventListener('click', function (e) {
@@ -73,11 +89,19 @@ document.addEventListener('DOMContentLoaded', function () {
     var scale = Number(button.dataset.scale);
 
     originals.forEach(function (o) {
-      o.node.nodeValue = scale === 1 ? o.text : o.text.replace(QTY, function (m, space, a, sep, b) {
-        var out = space + format(toNumber(a) * scale);
-        if (b) out += sep + format(toNumber(b) * scale);
-        return out;
-      });
+      if (scale === 1) {
+        o.node.nodeValue = o.text;
+        return;
+      }
+      var text = scaleParens(o.text, scale);
+      if (o.first) {
+        text = text.replace(QTY, function (m, space, a, sep, b) {
+          var out = space + format(toNumber(a) * scale);
+          if (b) out += sep + format(toNumber(b) * scale);
+          return out;
+        });
+      }
+      o.node.nodeValue = text;
     });
 
     box.querySelectorAll('button').forEach(function (btn) {
